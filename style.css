@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; padding: 0;
+  background-color: #fff;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #e75480, #9b59b6);
+  color: white; padding: 20px;
+  text-align: center;
+}
+
+header img {
+  max-height: 80px;
+}
+
+nav {
+  background: #f8f1fa;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #9b59b6;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e75480;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fde9f5;
+}
+
+.hero h1 {
+  color: #9b59b6;
+  font-size: 2.5em;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+section h2 {
+  color: #e75480;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #fde9f5;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.berita article {
+  background: #fdf6fb;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 5px solid #9b59b6;
+}
+
+footer {
+  background: #9b59b6;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.sosmed a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.sosmed a:hover {
+  text-decoration: underline;
+}
